@@ -23,7 +23,7 @@ jobs:
 
       - name: Extract Android source
         run: |
-          unzip -q PostBankKarganAndroid-source.zip
+          unzip -q PostBankKarganAndroid-ready.zip
           test -d PostBankKarganAndroid
 
       - name: Install Gradle
